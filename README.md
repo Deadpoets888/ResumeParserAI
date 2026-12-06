@@ -2,9 +2,6 @@
 
 **ResumeParserAI** is a full-stack AI resume parsing and hybrid retrieval platform powered by **Google Gemini**, **Neon PostgreSQL (`pgvector` HNSW + Object Storage + Realtime)**, **FastAPI**, and **React**. Recruiters can batch-upload PDF resumes, track live processing updates, and search candidates in plain natural language with evidence-backed explanations.
 
-- **Live Frontend (Vercel):** https://resume-parser-ai-five.vercel.app
-- **Live API (Render):** https://resume-parser-backend-mk20.onrender.com
-- **Migration & Rollout Runbook:** [docs/RUNBOOK_V2.md](docs/RUNBOOK_V2.md)
 
 ---
 
